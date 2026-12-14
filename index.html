@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>リネージュ クラシック | 課金効率</title>
+<style>
+:root{color-scheme:dark;--bg:#121517;--panel:#1b2023;--line:#353d40;--text:#e2e5e3;--muted:#a1aeae;--gold:#dfbd83;--green:#92d1ad;--red:#ed9b91;--blue:#92c1e5}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 'Yu Gothic UI','Meiryo',sans-serif}main{max-width:1380px;margin:auto;padding:24px}h1{margin:0;font-size:26px;letter-spacing:.04em}h2{margin:0 0 12px;font-size:17px}header{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}.muted,small{color:var(--muted);font-size:12px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:16px;margin-bottom:16px}a{color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:12px 0}.metric{padding:14px;background:#15191b;border:1px solid var(--line);border-radius:5px}.metric label{color:var(--muted);font-size:12px}.metric strong{font-size:27px;font-weight:650;display:block;font-variant-numeric:tabular-nums}.metric.red strong{color:var(--red)}.metric.gear strong{color:var(--gold)}.metric.blue strong{color:var(--blue)}.metric.green strong{color:var(--green)}.metric span{color:var(--muted);font-size:11px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}.controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px;margin:10px 0}.controls label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}input,select,button{font:inherit;background:#111619;color:var(--text);border:1px solid #4b5758;border-radius:4px;padding:7px 9px}input[type=number]{width:86px;text-align:right;font-variant-numeric:tabular-nums}button{cursor:pointer}button:hover{border-color:var(--gold);color:var(--gold)}button.primary{background:#433621;border-color:#92754a;color:#f2cf92}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{text-align:right;padding:10px 9px;border-bottom:1px solid var(--line)}th{font-size:12px;font-weight:500;color:var(--muted);background:#171c1e}td:first-child,th:first-child{text-align:left}td:first-child{white-space:normal;min-width:210px}.table-wrap{overflow:auto}td strong{font-weight:600}.best{color:var(--green);font-weight:650}.warn{color:#f0c58a}.note{color:var(--muted);font-size:12px;margin:8px 0 0}.tag{font-size:11px;background:#302b22;color:var(--gold);padding:1px 7px;border-radius:3px;display:inline-block}.line{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.right{margin-left:auto}.rowtitle{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.summary{padding:10px 12px;border-left:3px solid var(--gold);background:#24231e;line-height:1.8}.num{color:var(--gold);font-weight:600}.empty{color:var(--muted)}details{margin-top:8px}summary{cursor:pointer;color:var(--gold)}ul{padding-left:20px}.source{font-size:12px}.foot{margin-top:10px;color:var(--muted);font-size:12px}input:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}@media(max-width:850px){main{padding:12px}.grid{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}h1{font-size:21px}header{align-items:flex-start;flex-direction:column}.panel{padding:12px}th,td{padding:8px}.metric strong{font-size:23px}}
+.quick{border-color:#535148}.quick-controls{display:flex;gap:16px;flex-wrap:wrap;align-items:end;margin-top:2px}.quick-controls label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--muted)}.quick-controls input{width:180px;font-size:22px;padding:10px 13px}.quick-controls select{font-size:16px;padding:13px 16px;min-width:224px}.quick-grid{margin:18px 0}.auto-cols h2{font-size:15px}.purchase-list td:first-child,.purchase-list th:first-child{min-width:0;white-space:normal}.exchange-list>div{border-bottom:1px solid var(--line);padding:8px 0}.exchange-list b{color:var(--gold)}.section-title{font-size:16px;font-weight:600;color:var(--text);padding-bottom:4px}.quick-grid .active{border-color:var(--gold);background:#24231e}.quick-grid .active label{color:var(--gold)}details.panel:not([open]){padding-bottom:12px}@media(max-width:600px){.quick-controls{display:grid;grid-template-columns:1fr}.quick-controls input,.quick-controls select{width:100%}}
+.status-table th:first-child,.status-table td:first-child{min-width:180px}.status-table th:nth-child(2),.status-table td:nth-child(2){text-align:left;white-space:normal}.status-table td{padding:10px 12px}.status-table input[type=number]{width:92px}.status-table th:last-child,.status-table td:last-child{width:130px}@media(max-width:600px){.status-table td,.status-table th{padding:8px 6px}.status-table th:first-child,.status-table td:first-child{min-width:125px}.status-table input[type=number]{width:58px}}
+.quick-controls .essence-toggle{display:flex;flex-direction:row;align-items:center;gap:9px;padding:12px 0;color:var(--text);font-size:14px;cursor:pointer}.quick-controls .essence-toggle input{width:18px;height:18px;margin:0;padding:0;accent-color:var(--gold);cursor:pointer;flex-shrink:0}
+</style>
+</head>
+<body><main>
+<header><div><div class="muted">リネージュ クラシック 日本版 / 非公式</div><h1>課金効率シミュレーター</h1></div><div class="muted">2026/12/14時点の情報・今週の購入上限内</div></header>
+<section class="panel quick"><h2>購入プラン</h2><div class="quick-controls"><label for="budget">予算（円）<input id="budget" type="number" min="0" max="30000" value="1000" step="100"></label><label for="priority">優先するアイテム<select id="priority"><option value="gear">ドワーフの歯車</option><option value="red">レッド ポーション</option><option value="orange">オレンジ ポーション</option></select></label><label class="essence-toggle" for="excludeEssence"><input id="excludeEssence" type="checkbox">ピクシーのエッセンスを含めない</label></div><div class="grid quick-grid"><div class="metric"><label>購入金額</label><strong id="autoCost">—</strong><span id="autoLeft"></span></div><div class="metric gear"><label>ドワーフの歯車</label><strong id="autoGear">—</strong><span id="autoGearRate"></span></div><div class="metric red"><label>レッド ポーション</label><strong id="autoRed">—</strong><span id="autoRedRate"></span></div><div class="metric"><label>オレンジ ポーション</label><strong id="autoOrange">—</strong><span id="autoOrangeRate"></span></div><div class="metric green"><label>グリーン ポーション</label><strong id="autoGreen">—</strong><span id="autoGreenRate"></span></div></div><div class="cols auto-cols"><div><h2>購入する商品</h2><div class="table-wrap"><table class="purchase-list"><thead><tr><th>商品</th><th>購入数</th><th>金額</th></tr></thead><tbody id="autoPurchases"></tbody></table></div></div><div><h2>アイテムの交換</h2><div id="autoExchange" class="exchange-list"></div></div></div><p class="note" id="autoNote"></p></section>
+<section class="panel" id="productSettings"><h2>商品の購入状況</h2><p class="muted" style="margin:0 0 12px">アカウント制限は累計、週制限は今週購入した個数を入力してください。</p><div class="table-wrap"><table class="status-table"><thead><tr><th>商品名</th><th>購入上限</th><th>購入済み個数</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<footer class="muted" style="font-size:12px;line-height:1.8;margin:12px 0 36px">本ツールは個人制作の非公式シミュレーターです。NC Corporationおよびエヌ・シー・ジャパン株式会社とは関係ありません。ゲーム操作・ログイン・決済には関与しません。公式ショップ・告知とゲーム内確認に基づく2026/12/14時点の情報であり、最新の販売状況は公式を優先してください。販売終了予定日を経過した商品は候補から除外します。購入状況は利用中のブラウザ内に保存され、本ツールから外部へ送信されません。</footer>
+</main><script>
+const $=id=>document.getElementById(id), n=(id,max=99999)=>Math.max(0,Math.min(max,Math.floor(Number($(id).value)||0))), fmt=x=>x.toLocaleString('ja-JP'), dec=x=>x.toLocaleString('ja-JP',{maximumFractionDigits:2});
+const sources={shop:'https://lineageclassic.ncsoft.jp/news/news/lineageclassic/news/f26/20261202_shop',pack:'https://lineageclassic.ncsoft.jp/news/news/lineageclassic/news/f26/20261202_openpackage',cube:'https://lineageclassic.ncsoft.jp/news/news/lineageclassic/news/f26/20261209_growupevent',battle:'https://lineageclassic.ncsoft.jp/news/news/lineageclassic/news/f26/20261209_goods02'};
+const products=[
+ {id:'island',name:'神秘の話せる島のキューブ',price:300,end:'12/30',limit:'週1回 / 20時間ごと',src:'cube',cap:1,make:()=>({r:5000,g:250,c:20})},
+ {id:'supply',name:'話せる島の補給箱',price:1000,end:'12/16',limit:'アカウント3回',src:'pack',cap:3,make:()=>({r:500,b:30,g:115,c:12,w:45})},
+ {id:'recovery',name:'トリアノンの回復箱',price:300,end:'12/30',limit:'週50回',src:'shop',cap:50,make:()=>({b:10,c:2})},
+ {id:'speed',name:'トリアノンの加速箱',price:300,end:'12/23',limit:'週50回',src:'shop',cap:50,make:()=>({g:30,w:15,c:2})},
+ {id:'tria',name:'トリアの神秘のキューブ',price:300,end:'12/23',limit:'週20回 / 1時間ごと',src:'shop',cap:20,make:()=>({c:1})},
+ {id:'pixieSet',name:'ピクシーの砂時計セット ボックス',price:1000,end:'12/16',limit:'アカウント3回 / 砂時計11個',src:'shop',cap:3,make:()=>({e:11*pixieEss()})},
+ {id:'pixie',name:'ピクシーの砂時計箱',price:300,end:'2/3',limit:'購入制限なし / 砂時計3個',src:'shop',cap:100,make:()=>({e:3*pixieEss()})},
+ {id:'start',name:'話せる島のスタート パッケージ',price:2980,end:'1/27',limit:'1回 / 購入済みなら対象外',src:'pack',cap:1,make:()=>({r:1000,g:200,c:10,w:75})},
+ {id:'battle',name:'戦闘強化セット ボックス',price:3000,end:'12/23',limit:'週2回',src:'battle',cap:2,make:()=>({c:10})}
+];
+function pixieEss(){return 10}
+const blank=()=>({r:0,b:0,g:0,c:0,w:0,e:0,cost:0});
+function data(p){return {...blank(),...p.make(),cost:p.price}}
+function add(a,b,t=1){for(const k in a)a[k]+=(b[k]||0)*t;return a}
+const purchaseKey='lineage-payment-purchases-v3',oldKey='lineage-payment-availability-v2';
+const purchaseLimits={island:1,supply:3,recovery:50,speed:50,tria:20,pixieSet:3,start:1,battle:2};
+const purchaseLabels={island:'1個（週）',supply:'3個（アカウント）',recovery:'50個（週）',speed:'50個（週）',tria:'20個（週）',pixieSet:'3個（アカウント）',pixie:'購入制限なし',start:'1個（アカウント）',battle:'2個（週）'};
+const purchased=Object.fromEntries(products.map(p=>[p.id,0]));let remaining={};
+try{const saved=JSON.parse(localStorage.getItem(purchaseKey)||'null');if(saved){for(const p of products)if(Number.isInteger(saved[p.id]))purchased[p.id]=Math.max(0,Math.min(99999,saved[p.id]))}else{const old=JSON.parse(localStorage.getItem(oldKey)||'null');if(old?.remaining){for(const p of products)if(purchaseLimits[p.id]!==undefined&&Number.isInteger(old.remaining[p.id]))purchased[p.id]=Math.max(0,purchaseLimits[p.id]-old.remaining[p.id])}}}catch(e){}
+function savePurchases(){try{localStorage.setItem(purchaseKey,JSON.stringify(purchased))}catch(e){}}
+function salesEnded(p){const [m,d]=p.end.split("/").map(Number),year=m===12?2026:2027;return Date.now()>=Date.parse(`${year}-${String(m).padStart(2,"0")}-${String(d).padStart(2,"0")}T05:00:00+09:00`)}
+function computeRemaining(){for(const p of products)remaining[p.id]=salesEnded(p)?0:purchaseLimits[p.id]===undefined?p.cap:Math.max(0,purchaseLimits[p.id]-purchased[p.id])}
+function status(p){return salesEnded(p)?'販売終了予定日を経過':purchaseLimits[p.id]===undefined?'':remaining[p.id]===0?'購入上限到達':'残り '+fmt(remaining[p.id])+'個'}
+function setPurchased(id,value){const p=products.find(p=>p.id===id);if(!p)return;purchased[id]=Math.max(0,Math.min(99999,Math.floor(Number(value)||0)));computeRemaining();savePurchases();const el=$('status-'+id);if(el){el.textContent=status(p);el.className=remaining[id]===0?'warn':'muted'}optimize()}
+function totals(cs){let t=blank();products.forEach(p=>add(t,data(p),Math.min(remaining[p.id],cs[p.id]||0)));return t}
+function renderRows(){ $('rows').innerHTML=products.map(p=>`<tr><td><span>${p.name}</span></td><td><span>${purchaseLabels[p.id]||'上限未確認'}</span><br><small id="status-${p.id}" class="${remaining[p.id]===0?'warn':'muted'}">${status(p)}</small></td><td><input aria-label="${p.name}の購入済み個数" type="number" inputmode="numeric" min="0" max="99999" step="1" data-purchased="${p.id}" value="${purchased[p.id]}"></td></tr>`).join('');document.querySelectorAll('[data-purchased]').forEach(el=>{el.addEventListener('input',()=>setPurchased(el.dataset.purchased,el.value));el.addEventListener('change',()=>{el.value=purchased[el.dataset.purchased]})})}
+computeRemaining();savePurchases();
+// Integer exchanges: only verified guaranteed contents are counted.
+function allocate(d,kind){
+ const cb=kind==='gear'?0:Math.floor(d.c/10),cg=Math.floor((d.c-10*cb)/2),ob=kind==='orange'?d.b:0;
+ const eg=kind==='gear'?Math.floor(d.e/15):0,eLeft=d.e-eg*15,redBags=Math.floor(eLeft/6);
+ // An essence consumable bag costs 10 rather than 6 and grants 5 additional green potions.
+ // Use the 4 extra essence only if it does not reduce the number of red bags.
+ const ec=redBags>0&&eLeft%6>=4?1:0,eb=redBags-ec;
+ return {cb,cg,ob,eg,eb,ec,r:d.r+(d.b-ob)*100+(cb+eb+ec)*100,o:ob*40,g:cg+eg,green:d.g+(cb+ec)*5,cLeft:d.c-cb*10-cg*2,eLeft:d.e-eg*15-eb*6-ec*10};
+}
+function better(v,old,kind){const key=kind==='red'?'r':kind==='orange'?'o':'g';if(!old)return true;if(v[key]!==old[key])return v[key]>old[key];if(v.cost!==old.cost)return v.cost<old.cost;if(kind!=='red'&&v.r!==old.r)return v.r>old.r;if(kind!=='gear'&&v.g!==old.g)return v.g>old.g;return v.green>old.green}
+function findBest(budget,kind,cap=remaining){
+ const limit=Math.min(30000,budget),pe=pixieEss(),prod=Object.fromEntries(products.map(p=>[p.id,data(p)]));let best=null;
+ // Recovery, speed, and Tria cube share a 300-yen price. Recovery always dominates speed for the supported goals; both provide more crystals than Tria.
+ for(let i=0;i<=cap.island;i++)for(let s=0;s<=cap.supply;s++)for(let st=0;st<=cap.start;st++)for(let bt=0;bt<=cap.battle;bt++){
+  let base=i*300+s*1000+st*2980+bt*3000;if(base>limit)continue;
+  for(let q=0;q<=Math.min(cap.recovery+cap.speed+cap.tria,Math.floor((limit-base)/300));q++){
+   const recovery=Math.min(q,cap.recovery),speed=Math.min(q-recovery,cap.speed),tria=q-recovery-speed;
+   const cs={island:i,supply:s,start:st,battle:bt,recovery,speed,tria},d=blank();Object.entries(cs).forEach(([id,count])=>add(d,prod[id],count));
+   for(let ps=0;ps<=Math.min(kind==='orange'?0:cap.pixieSet,Math.floor((limit-d.cost)/1000));ps++){
+    const maxp=Math.min(kind==='orange'?0:cap.pixie,Math.floor((limit-d.cost-ps*1000)/300));
+    const initial=ps*11*pe,maxE=initial+maxp*3*pe,denom=kind==='gear'?15:6;
+    // The objective is monotone in essence. Select the cheapest number of normal boxes that reaches the best value.
+    const minE=denom*Math.floor(maxE/denom),pp=kind==='orange'?0:Math.max(0,Math.min(maxp,Math.ceil((minE-initial)/(3*pe))));
+    const full={...d,e:initial+pp*3*pe,cost:d.cost+ps*1000+pp*300};
+    const v={cs:{...cs,pixieSet:ps,pixie:pp},cost:full.cost,...allocate(full,kind)};
+    if(better(v,best,kind))best=v;
+   }
+  }
+ }
+ return best;
+}
+function optimize(){const cap={...remaining};if($('excludeEssence').checked){cap.pixieSet=0;cap.pixie=0}renderAuto(findBest(n('budget',30000),$('priority').value||'gear',cap));}
+
+function renderAuto(v){
+ let t=totals(v.cs),g=v.green,choice=$('priority').value,budget=n('budget',30000),rate=x=>v.cost?dec(x*1000/v.cost)+' / 1,000円':'—';
+ for(const [id,value] of Object.entries({autoCost:fmt(v.cost)+'円',autoLeft:'残予算 '+fmt(Math.max(0,budget-v.cost))+'円',autoGear:fmt(v.g)+'個',autoRed:fmt(v.r)+'個',autoOrange:fmt(v.o)+'個',autoGreen:fmt(g)+'個',autoGearRate:rate(v.g)+' · ATS '+fmt(v.g)+'時間',autoRedRate:rate(v.r),autoOrangeRate:rate(v.o),autoGreenRate:rate(g)}))$(id).textContent=value;
+ document.querySelectorAll('.quick-grid .metric').forEach((el,i)=>el.classList.toggle('active',i===({gear:1,red:2,orange:3}[choice])));
+ $('autoPurchases').innerHTML=products.filter(p=>v.cs[p.id]).map(p=>'<tr><td>'+p.name+'</td><td>×'+fmt(v.cs[p.id])+'</td><td>'+fmt(p.price*v.cs[p.id])+'円</td></tr>').join('')||'<tr><td colspan="3" class="empty">購入なし</td></tr>';
+ let cg=Math.floor((t.c-v.cb*10)/2),lines=[];
+ if(t.c)lines.push('冒険者のクリスタル <b>'+fmt(t.c)+'個</b><br>歯車 '+fmt(v.cg)+'個・消耗品袋 '+fmt(v.cb)+'袋'+(v.cLeft?'・残り '+fmt(v.cLeft)+'個':''));
+ if(t.e)lines.push('ピクシーのエッセンス <b>'+fmt(t.e)+'個</b><br>歯車 '+fmt(v.eg)+'個・赤ポーション袋 '+fmt(v.eb)+'袋'+(v.ec?'・消耗品袋 '+fmt(v.ec)+'袋':'')+(v.eLeft?'・残り '+fmt(v.eLeft)+'個':''));
+ if(t.b)lines.push('回復ポーション選択袋 <b>'+fmt(t.b)+'袋</b><br>赤 '+fmt(t.b-v.ob)+'袋・橙 '+fmt(v.ob)+'袋');
+ if(t.w)lines.push('2段加速選択袋：ワッフル <b>'+fmt(t.w)+'個</b>');
+ $('autoExchange').innerHTML=lines.length?lines.map(x=>'<div>'+x+'</div>').join(''):'<div class="muted">交換なし</div>';
+ let notes=['確定報酬をすべて受け取った場合（抽選・イベントポイントは集計外）'];if($('excludeEssence').checked)notes.push('ピクシーのエッセンスは集計外');if(v.cs.island)notes.push('話せる島キューブは10回完走時の数量（20時間間隔・最短180時間）');if(v.cs.tria)notes.push('トリアキューブは10回完走時の数量');if(v.cs.pixie||v.cs.pixieSet)notes.push('砂時計 '+fmt(v.cs.pixie*3+v.cs.pixieSet*11)+'時間の有効接続が必要。エッセンス1日60個・歯車交換1日3個の上限により最短'+fmt(Math.max(Math.ceil(t.e/60),Math.ceil(v.eg/3)))+'日');if(v.cs.supply)notes.push('話せる島の補給箱は12/16メンテナンス前まで');if(v.cs.pixieSet)notes.push('砂時計セットは12/16終了予定（ショップ表示より）');if(v.cs.speed)notes.push('加速箱は12/23終了予定（ショップ表示より）');if(Number($('budget').value)>30000)notes.push('試算上限は30,000円');$('autoNote').textContent=notes.join(' / ');
+}
+
+function update(){renderRows();optimize()}
+$('budget').addEventListener('input',optimize);$('priority').addEventListener('change',optimize);try{$('excludeEssence').checked=localStorage.getItem('lineage-payment-exclude-essence')==='1'}catch(e){}$('excludeEssence').addEventListener('change',()=>{try{localStorage.setItem('lineage-payment-exclude-essence',$('excludeEssence').checked?'1':'0')}catch(e){}optimize()});update();
+</script></body></html>
+
